@@ -7,6 +7,7 @@
 ![Release](https://img.shields.io/github/v/release/MrDarkLord-Dev/telegram-ai-bot?style=for-the-badge&color=orange)
 
 </div>
+
 # Telegram AI Assistant Bot
 
 Многофункциональный асинхронный Telegram-бот на базе **aiogram 3**, объединяющий текстовые LLM, генерацию и анализ изображений, распознавание голосовых сообщений, обработку документов и планировщик задач с напоминаниями.
